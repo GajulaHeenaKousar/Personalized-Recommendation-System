@@ -45,7 +45,7 @@ For a more detailed overview of the repository, please see the documents on the 
 
 For some of the practical scenarios where recommendation systems have been applied, see [scenarios](scenarios). 
 
-## Getting Started
+### Getting Started
 
 We recommend [uv](https://docs.astral.sh/uv/) for environment management (10-100x faster than conda/pip), and [VS Code](https://code.visualstudio.com/) for development. To install the recommenders package and run an example notebook on Linux/WSL:
 
